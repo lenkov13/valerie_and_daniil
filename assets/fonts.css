@@ -1,0 +1,30 @@
+@font-face {
+  font-family: 'Libre Baskerville';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(font-0.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Libre Baskerville';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(font-1.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Imperial Script';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(imperial-script.ttf) format('truetype');
+}
+
+@font-face {
+  font-family: 'Imperial';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(imperial.ttf) format('truetype');
+  unicode-range: U+0400-04FF;
+}
